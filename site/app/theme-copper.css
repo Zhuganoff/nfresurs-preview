@@ -27,3 +27,16 @@ canvas.waves{ display:none !important; }
 
 /* акцент вкладки «Маркетплейс» (бывш. Объявления) — в тон темы, не оранжевый */
 nav.tabbar button[data-tab="ads"]{ --tab-c: var(--accent) !important; }
+
+/* ——— экран входа #login-gate: светлая медно-кремовая гамма ——— */
+#login-gate{ background:var(--app-bg) !important; color:var(--text) !important; }
+#login-gate .lg-veil{ background:rgba(250,249,246,.55) !important; }
+.lg-card{ background:#fff !important; color:var(--text) !important; box-shadow:0 24px 70px rgba(40,30,20,.14) !important; }
+.lg-card #lg-title, .lg-card h1, .lg-card h2{ color:var(--text) !important; }
+.lg-card input{ background:#F7F7F7 !important; color:var(--text) !important; border-color:var(--hair) !important; }
+.lg-card input::placeholder{ color:var(--text-faint) !important; }
+.lg-card input:focus{ border-color:var(--accent) !important; box-shadow:0 0 0 3px rgba(166,66,37,.18) !important; }
+.lg-card button{ background:var(--accent) !important; color:#fff !important; box-shadow:0 14px 40px -12px rgba(166,66,37,.5) !important; }
+.lg-card button:hover{ background:var(--accent-deep) !important; }
+.lg-card a{ color:var(--accent) !important; }
+.auth-screen .auth-close{ color:var(--text) !important; }
