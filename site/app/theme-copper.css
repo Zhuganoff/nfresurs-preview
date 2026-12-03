@@ -1,0 +1,29 @@
+/* ─────────────────────────────────────────────────────────────────────────
+   Кабинет «Отходы в доходы» — контрастная медно-кремовая палитра (Фаблу V2).
+   Подключается ПОСЛЕДНИМ; переопределяет переменные :root. Форсируем светлую
+   тему (на <html> data-theme="light"), чтобы единая палитра на всех устройствах
+   и в Telegram. Меняем ТОЛЬКО вид — логику/вкладки/маршруты не трогаем.
+   ───────────────────────────────────────────────────────────────────────── */
+
+:root{
+  --app-bg:#F3F3F3; --app-bg2:#ECECEC; --surface:#FFFFFF; --surface-2:#F7F7F7;
+  --text:#252B2B; --text-dim:#5A636D; --text-faint:#8B949E;
+  --hair:#DEDEDE; --accent:#A64225; --accent-soft:#F8E7DF;
+  --urgent:#C1443B; --fresh:#2F8065; --warn:#C78A24;
+  --nav-bg:rgba(248,247,246,.72);
+  --glass:#FFFFFF; --glass-2:#F7F7F7;
+  --glass-brd:rgba(255,255,255,.85); --glass-hair:rgba(120,110,100,.16);
+  --shadow:rgba(40,30,20,.10); --shadow-s:rgba(40,30,20,.06);
+  --glow-a:rgba(166,66,37,.08); --glow-b:rgba(140,59,34,.06);
+}
+
+/* системный SF Pro */
+body, button, input, select, textarea, h1,h2,h3,h4,h5,h6{
+  font-family:-apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif !important;
+}
+
+/* тёмный WebGL-фон не нужен в светлом кабинете */
+canvas.waves{ display:none !important; }
+
+/* акцент вкладки «Маркетплейс» (бывш. Объявления) — в тон темы, не оранжевый */
+nav.tabbar button[data-tab="ads"]{ --tab-c: var(--accent) !important; }
