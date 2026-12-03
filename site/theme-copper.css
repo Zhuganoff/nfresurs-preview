@@ -31,3 +31,11 @@ canvas.waves{ display:none !important; }
 a{ color:var(--accent); }
 
 /* ——— точечные правила секций добавляются после проверки в превью ——— */
+
+/* ——— этап 1: перекрытие hardcoded тёмных контейнеров лендинга ——— */
+.bg{ background:var(--bg) !important; }
+.top, body.has-waves .top{ background:var(--bg) !important; }
+.nav-drop{ background:var(--bg-2) !important; border-color:var(--hair) !important; color:var(--text) !important; }
+/* карточки лотов в герое — светлое стекло вместо тёмного */
+.hero-growth, .lot-card, .card{ background:#ffffffcc !important; border-color:var(--hair) !important; }
+/* на всякий: крупные тёмные секции по их фону-переменной уже светлые (var(--bg)) */
